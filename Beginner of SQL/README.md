@@ -107,16 +107,14 @@ By completing this beginner stage, my learning objectives are to:
 
 ## 📌 Learning Status
 
-\<details> \<summary>\<strong>Beginner Stage — Learning Materials\</strong>\</summary>
+### Beginner Stage — Learning Materials
 
 - [x] Query Data
 - [x] Data Definition Language (DDL)
 - [x] Data Manipulation Language (DML)
 - [x] MySQL Dataset Scripts
 
-\</details>
-
-*Note: The checklist indicates that the learning materials have been uploaded, not necessarily that every topic has been mastered.*
+> **Note:** This checklist indicates that the learning materials have been uploaded, not necessarily that every topic has been mastered.
 
 ---
 
