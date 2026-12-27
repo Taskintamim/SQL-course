@@ -117,7 +117,7 @@ SELECT TOP 2 *
 FROM Orders
 ORDER BY order_date DESC
 
-/* Cool SQL Techniqques
+/* Cool SQL Techniques
 1.Multi-Qqueries -> You can write multiple queries in a single SQL statement and separate them with a semicolon (;). This allows you to retrieve data from multiple tables or perform different operations in one go.
 Example:
 SELECT * FROM Customers;
